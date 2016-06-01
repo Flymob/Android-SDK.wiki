@@ -1,10 +1,10 @@
 # Getting started
 
-### Table of contents
-### [Jar integration](https://github.com/Flymob/Android-SDK/wiki#jar-integration)<br>
-### [Interstitial](https://github.com/Flymob/Android-SDK/wiki#interstitial-1)<br>
-### [MoPub adapter](https://github.com/Flymob/Android-SDK/wiki#mopub-mediation)<br>
-### [Native Ad](https://github.com/Flymob/Android-SDK/wiki#nativead)
+Table of contents
+[Jar integration](https://github.com/Flymob/Android-SDK/wiki#jar-integration)<br>
+[Interstitial](https://github.com/Flymob/Android-SDK/wiki#interstitial-1)<br>
+[MoPub adapter](https://github.com/Flymob/Android-SDK/wiki#mopub-mediation)<br>
+[Native Ad](https://github.com/Flymob/Android-SDK/wiki#nativead)
 
 ## Requirements and Dependencies:
 
