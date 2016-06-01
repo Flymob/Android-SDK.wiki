@@ -7,9 +7,9 @@
 
 ## Jar integration
 
-1. Get latest sdk and add it to your project
+- Get latest sdk and add it to your project
 
-2. Upgrade your Android Manifest (add all permissions, activities and services):
+- Upgrade your Android Manifest (add all permissions, activities and services):
 
 ```
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
@@ -57,9 +57,9 @@
 
 **Note:** ACCESS_COARSE_LOCATION or ACCESS_FINE_LOCATION are only needed if you want the device to automatically send the user's location for targeting.
 
-3. Add Google Play Sevices. Follow the instructions on the Android Developer Site for setting up Google Play Services. We recommend always using the latest version of Google Play Services.
+- Add Google Play Sevices. Follow the instructions on the Android Developer Site for setting up Google Play Services. We recommend always using the latest version of Google Play Services.
 
-4. You can enable detailed logs by setting FlyMob.setDebugMode(true), or creating empty folder FlyMobSdkLog in the root of the external storage of the device.
+- You can enable detailed logs by setting FlyMob.setDebugMode(true), or creating empty folder FlyMobSdkLog in the root of the external storage of the device.
 
 ##Interstitial
 
