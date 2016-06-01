@@ -1,6 +1,6 @@
 # Getting started
 
-Table of contents
+Table of contents<br>
 [Jar integration](https://github.com/Flymob/Android-SDK/wiki#jar-integration)<br>
 [Interstitial](https://github.com/Flymob/Android-SDK/wiki#interstitial-1)<br>
 [MoPub adapter](https://github.com/Flymob/Android-SDK/wiki#mopub-mediation)<br>
