@@ -1,1 +1,1 @@
-`https://github.com/Flymob/Android-SDK/wiki#jar-integration`
+[Jar integration](https://github.com/Flymob/Android-SDK/wiki#jar-integration)
