@@ -1,0 +1,1 @@
+`https://github.com/Flymob/Android-SDK/wiki#jar-integration`
