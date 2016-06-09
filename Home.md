@@ -46,15 +46,15 @@ Table of contents<br>
  
     <application>
         <activity
-            android:name="net.flymob.sdk.common.ads.interstitial.activity.FlyMobActivity"
+            android:name="com.flymob.sdk.common.ads.interstitial.activity.FlyMobActivity"
             android:configChanges="keyboardHidden|orientation|screenSize" />
         <!--MRAID video-->
         <activity
-            android:name="net.flymob.sdk.common.ads.interstitial.activity.FlyMobVideoActivity"
+            android:name="com.flymob.sdk.common.ads.interstitial.activity.FlyMobVideoActivity"
             android:configChanges="keyboardHidden|orientation|screenSize" />
         <!--MRAID video end-->
         <service
-            android:name="net.flymob.sdk.internal.server.FlyMobService"
+            android:name="com.flymob.sdk.internal.server.FlyMobService"
             android:exported="false" />
     </application>
 </manifest>
