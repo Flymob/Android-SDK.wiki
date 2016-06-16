@@ -242,3 +242,6 @@ public class InterstitialActivity extends AppCompatActivity {
 }
 ```
 See our sample app code.
+
+MoPub Mediation
+-----------------------
