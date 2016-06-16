@@ -247,7 +247,7 @@ public class InterstitialActivity extends AppCompatActivity {
     }
 }
 ```
-See our sample app code.
+<i>See our sample app code.</i>
 
 MoPub Mediation
 -----------------------
@@ -418,5 +418,4 @@ Your completed code for displaying ad, can look something like this:
     }
 ...
 ```
-
 <i>See our sample app code.</i>
