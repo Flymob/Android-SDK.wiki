@@ -257,4 +257,11 @@ MoPub Mediation
 3.Create Custom Native Network in your MoPub account.
 
 * Click "Add a Network" in Networks section.
+
 ![1](https://cloud.githubusercontent.com/assets/6950591/16112141/206d17be-33c7-11e6-9275-967f00a75772.png)
+
+* Select "Custom Native Network" in opened dialog.
+
+![2](https://cloud.githubusercontent.com/assets/6950591/16112142/206da378-33c7-11e6-8871-795c43eb874f.png)
+
+4.Fill "Custom Event Class" field with **com.mopub.mobileads.MoPubInterstitialProxy**
