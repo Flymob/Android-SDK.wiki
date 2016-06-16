@@ -265,3 +265,9 @@ MoPub Mediation
 ![2](https://cloud.githubusercontent.com/assets/6950591/16112142/206da378-33c7-11e6-8871-795c43eb874f.png)
 
 4.Fill "Custom Event Class" field with **com.mopub.mobileads.MoPubInterstitialProxy**
+
+5.Provide FlyMob zoneId for "Custom Event Class Data":
+
+```json
+{"zone_id":YOUR_ZONE_ID}
+```
