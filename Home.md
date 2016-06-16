@@ -257,3 +257,4 @@ MoPub Mediation
 3.Create Custom Native Network in your MoPub account.
 
 * Click "Add a Network" in Networks section.
+![1](https://cloud.githubusercontent.com/assets/6950591/16112141/206d17be-33c7-11e6-9275-967f00a75772.png)
