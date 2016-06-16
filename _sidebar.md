@@ -1,6 +1,9 @@
-[Jar integration](https://github.com/Flymob/Android-SDK/wiki#jar-integration)<br>
-[Interstitial](https://github.com/Flymob/Android-SDK/wiki#interstitial)<br>
-[MoPub adapter](https://github.com/Flymob/Android-SDK/wiki#mopub-mediation)<br>
-[Native Ad](https://github.com/Flymob/Android-SDK/wiki#nativead)
-
-
+* [Getting started](https://github.com/Flymob/Android-SDK/wiki#getting-started)
+    * [Requirements and Dependencies](https://github.com/Flymob/Android-SDK/wiki#requirements-and-dependencies)
+    * [Proguard](https://github.com/Flymob/Android-SDK/wiki#proguard)
+* [Integration](https://github.com/Flymob/Android-SDK/wiki#integration)
+    * [Gradle (jcenter)](https://github.com/Flymob/Android-SDK/wiki#gradle-jcenter)
+    * [Jar integration](https://github.com/Flymob/Android-SDK/wiki#jar-integration)
+* [Interstitial](https://github.com/Flymob/Android-SDK/wiki#interstitial)
+    * [MoPub Mediation](https://github.com/Flymob/Android-SDK/wiki#mopub-mediation)
+* [NativeAd](https://github.com/Flymob/Android-SDK/wiki#nativead)
