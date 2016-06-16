@@ -81,3 +81,8 @@ Jar integration
 **Important:** Replace ${applicationId} by your package name if you are not using gradle.
 
 **Note:** ACCESS_COARSE_LOCATION or ACCESS_FINE_LOCATION are only needed if you want the device to automatically send the user's location for targeting.
+
+3.Add Google Play Sevices
+Follow the [instructions](https://developers.google.com/android/guides/setup) on the Android Developer Site for setting up Google Play Services. We recommend always using the latest version of Google Play Services.
+
+4. You can enable detailed logs by setting FlyMob.setDebugMode(true), or creating empty folder FlyMobSdkLog in the root of the external storage of the device.
