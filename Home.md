@@ -85,4 +85,4 @@ Jar integration
 3.Add Google Play Sevices
 Follow the [instructions](https://developers.google.com/android/guides/setup) on the Android Developer Site for setting up Google Play Services. We recommend always using the latest version of Google Play Services.
 
-4. You can enable detailed logs by setting FlyMob.setDebugMode(true), or creating empty folder FlyMobSdkLog in the root of the external storage of the device.
+4.You can enable detailed logs by setting FlyMob.setDebugMode(true), or creating empty folder FlyMobSdkLog in the root of the external storage of the device.
