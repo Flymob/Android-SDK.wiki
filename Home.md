@@ -271,3 +271,7 @@ MoPub Mediation
 ```json
 {"zone_id":YOUR_ZONE_ID}
 ```
+
+The result will be as shown below:
+
+![3](https://cloud.githubusercontent.com/assets/6950591/16112143/206da2f6-33c7-11e6-9ad6-4b99741fbeba.png)
