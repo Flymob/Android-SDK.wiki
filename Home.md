@@ -6,6 +6,7 @@
     * [Jar integration](https://github.com/Flymob/Android-SDK/wiki#jar-integration)
 * [Interstitial](https://github.com/Flymob/Android-SDK/wiki#interstitial)
     * [MoPub Mediation](https://github.com/Flymob/Android-SDK/wiki#mopub-mediation)
+* [NativeAd](https://github.com/Flymob/Android-SDK/wiki#nativead)
 
 
 Getting started
