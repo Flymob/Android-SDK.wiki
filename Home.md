@@ -360,7 +360,7 @@ If you use ListView, GridView, RecyclerView or any other design, where you want 
 
 ***
 **IMPORTANT:** 
-if your NativeAd container will not be registered by **registerView**, ad impression will not be counted. (It is thought that ad was shown, if it was on the screen at least **1** second).
+if your NativeAd container will not be registered by **registerView**, ad impression will not be counted (It is thought that ad was shown, if it was on the screen at least **1** second).
 ***
 
 6.You should open Ad link by **openClickUrl()**.
@@ -418,4 +418,5 @@ Your completed code for displaying ad, can look something like this:
     }
 ...
 ```
-**See our sample app code. **
+
+**See our sample app code.**
