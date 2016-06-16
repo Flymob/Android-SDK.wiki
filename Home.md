@@ -419,4 +419,4 @@ Your completed code for displaying ad, can look something like this:
 ...
 ```
 
-**See our sample app code.**
+<i>See our sample app code.</i>
