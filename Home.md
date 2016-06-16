@@ -249,3 +249,11 @@ See our sample app code.
 
 MoPub Mediation
 -----------------------
+
+1.Integrate MoPub Sdk. Follow their [integration guide](https://github.com/mopub/mopub-android-sdk).
+
+2.Integrate FlyMob Sdk. Read Getting started.
+
+3.Create Custom Native Network in your MoPub account.
+
+* Click "Add a Network" in Networks section.
