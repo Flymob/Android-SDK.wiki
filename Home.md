@@ -329,6 +329,7 @@ NativeAd data and how to get it:
 * text (String) - use **getText()**
 * rating (float) - use **getRating()**
 * cta (call to action, String) - use **getCta()**
+
 ***
 * image (Bitmap - 1200x627)
 
@@ -339,6 +340,7 @@ When the Ad is loaded you should use **displayImage(yourImageView)** to display 
 We recommend always use **displayImage**. 
 
 **displayImage** asynchronously load image and cash it in memory even if **preloadImage** is set to false.
+
 ***
 * icon (Bimap - 80x80)
 
