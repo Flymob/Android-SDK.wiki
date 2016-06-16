@@ -88,4 +88,9 @@ Follow the [instructions](https://developers.google.com/android/guides/setup) on
 4.You can enable detailed logs by setting FlyMob.setDebugMode(true), or creating empty folder **FlyMobSdkLog** in the root of the external storage of the device.
 
 Interstitial
------------------------
+=====
+1.The FlyMob SDK provides a custom class, FlyMobInterstitial, that handles fetching and displaying fullscreen interstitial ads.
+
+To ensure a **smooth** experience, you **should pre-fetch** the content **as soon as your Activity is created**, then display it if the fetch was successful.
+
+In the Activity in which you want to show the interstitial ad, declare a FlyMobInterstitial instance variable:
