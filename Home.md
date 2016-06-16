@@ -345,6 +345,15 @@ You can set if sdk should preload icon or not (depending on your needs and desig
 
 When the Ad is loaded you should use **displayImage(yourImageView)** to display icon. Anyway if for some reason you can't use such method, you can get urlString by **getIconUrl()** (don't forget to set **preloadIcon(false)** in this case). 
 
-We recommend always use displayImage. 
+We recommend always use **displayImage**. 
 
 **displayIcon** asynchronously load icon and cash it in memory even if **preloadIcon** is set to false.
+
+
+5.Now you should register your NativeAd container view by **registerView(ViewGroup)**. 
+
+If you use ListView, GridView, RecyclerView or any other design, where you want to show one add more than one time on the screen, you should call **registerView** for every container (see sample app).
+
+**IMPORTANT
+***
+:** if your NativeAd container will not be registered by **registerView**, ad impression will not be counted. (It is thought that ad was shown, if it was on the screen at least **1** second).
