@@ -94,3 +94,6 @@ Interstitial
 To ensure a **smooth** experience, you **should pre-fetch** the content **as soon as your Activity is created**, then display it if the fetch was successful.
 
 In the Activity in which you want to show the interstitial ad, declare a FlyMobInterstitial instance variable:
+```java
+FlyMobInterstitial mFlyMobInterstitial;
+```
