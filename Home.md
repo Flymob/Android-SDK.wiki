@@ -7,10 +7,16 @@ Getting started
 =====
 Requirements and Dependencies
 -----------------------
+* Android **2.3.1** (API Version 9) and up;
+* Google Play Services, we recommend at least 7.0.0 (You should compile your app against the Google Play Services Library in order to use the Android Advertising ID instead of the device ID, as required by Google. Not using Android Advertising ID may result your submission to the Play Store being **rejected**).
 
-- Android **2.3.1** (API Version 9) and up;
-- Google Play Services, we recommend at least 7.0.0 (You should compile your app against the Google Play Services Library in order to use the Android Advertising ID instead of the device ID, as required by Google. Not using Android Advertising ID may result your submission to the Play Store being **rejected**).
-
+Proguard
+-----------------------
+If you use proguard, add this to your proguard file:
+```xml
+-keep public class com.flymob.sdk.common.** { public *; }
+-keep public class com.mopub.mobileads.* { public *; }
+```
 
 ## Jar integration
 
