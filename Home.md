@@ -33,4 +33,5 @@ compile 'com.google.android.gms:play-services-ads:7.0.0'
 Jar integration
 -----------------------
 1.Get latest sdk and add it to your project.
+
 2.Upgrade your Android Manifest (add all permissions, activities and services):
