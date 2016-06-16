@@ -78,3 +78,5 @@ Jar integration
     </application>
 </manifest>
 ```
+**Important:** Replace ${applicationId} by your package name if you are not using gradle.
+**Note:** ACCESS_COARSE_LOCATION or ACCESS_FINE_LOCATION are only needed if you want the device to automatically send the user's location for targeting.
