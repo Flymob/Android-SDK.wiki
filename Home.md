@@ -5,6 +5,7 @@
     * [Gradle (jcenter)](https://github.com/Flymob/Android-SDK/wiki#gradle-jcenter)
     * [Jar integration](https://github.com/Flymob/Android-SDK/wiki#jar-integration)
 * [Interstitial](https://github.com/Flymob/Android-SDK/wiki#interstitial)
+    * [Gradle (jcenter)](https://github.com/Flymob/Android-SDK/wiki#mopub-mediation)
 
 
 Getting started
