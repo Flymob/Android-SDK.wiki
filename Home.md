@@ -241,4 +241,4 @@ public class InterstitialActivity extends AppCompatActivity {
     }
 }
 ```
-_See our sample app code. _
+See our sample app code.
