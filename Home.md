@@ -354,7 +354,7 @@ We recommend always use **displayImage**.
 
 If you use ListView, GridView, RecyclerView or any other design, where you want to show one add more than one time on the screen, you should call **registerView** for every container (see sample app).
 
-**IMPORTANT:** 
 ***
+**IMPORTANT:** 
 if your NativeAd container will not be registered by **registerView**, ad impression will not be counted. (It is thought that ad was shown, if it was on the screen at least **1** second).
 ***
