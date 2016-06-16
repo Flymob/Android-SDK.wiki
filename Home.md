@@ -358,3 +358,60 @@ If you use ListView, GridView, RecyclerView or any other design, where you want 
 **IMPORTANT:** 
 if your NativeAd container will not be registered by **registerView**, ad impression will not be counted. (It is thought that ad was shown, if it was on the screen at least **1** second).
 ***
+
+6.You should open Ad link by **openClickUrl()**.
+
+You can check if opening the url is possible or not by **canOpenClickUrl()**.
+```java
+if (mFlyMobNativeAd.canOpenClickUrl()) {
+    mFlyMobNativeAd.openClickUrl();
+}
+```
+
+7.Don't forget to call **onDestroy()** on the NativeAd in your Activity’s onDestroy method (use onDestroyView for fragment).
+
+Your completed code for displaying ad, can look something like this:
+```java
+...
+    @Override
+    public void loaded(FlyMobNativeAd nativeAd) {
+        ToastHelper.showMessage(NativeAdActivity.this, "loaded");
+        LayoutInflater layoutInflater = LayoutInflater.from(NativeAdActivity.this);
+        ViewGroup nativeAdView = (ViewGroup) layoutInflater.inflate(R.layout.native_ad, null);
+        TextView title = (TextView) nativeAdView.findViewById(R.id.title);
+        TextView text = (TextView) nativeAdView.findViewById(R.id.text);
+        TextView rating = (TextView) nativeAdView.findViewById(R.id.rating);
+        Button openUrlButton = (Button) nativeAdView.findViewById(R.id.button_open_url);
+        ImageView icon = (ImageView) nativeAdView.findViewById(R.id.icon);
+        ImageView image = (ImageView) nativeAdView.findViewById(R.id.image);
+ 
+        title.setText(mFlyMobNativeAd.getTitle());
+        text.setText(mFlyMobNativeAd.getText());
+        rating.setText(String.format(getString(R.string.rating), mFlyMobNativeAd.getRating()));
+        openUrlButton.setText(mFlyMobNativeAd.getCta());
+ 
+        View.OnClickListener openClickListener = new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                if (mFlyMobNativeAd.canOpenClickUrl()) {
+                    mFlyMobNativeAd.openClickUrl();
+                }
+            }
+        };
+ 
+        openUrlButton.setOnClickListener(openClickListener);
+        image.setOnClickListener(openClickListener);
+ 
+        mFlyMobNativeAd.displayIcon(icon);
+        mFlyMobNativeAd.displayImage(image);
+ 
+        //If you don't call registerView, impression will not be counted!
+        mFlyMobNativeAd.registerView(nativeAdView);
+ 
+        mNativeAdPlace.removeAllViews();
+        mNativeAdPlace.addView(nativeAdView, new FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
+    }
+...
+```
+**See our sample app code. **
