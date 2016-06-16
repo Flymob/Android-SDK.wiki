@@ -1,6 +1,16 @@
-* [Getting started]()
-    * [Requirements and Dependencies](https://github.com/Flymob/Unity-Plugin/wiki#requirements-and-dependencies)
-    * [Proguard](https://github.com/Flymob/Unity-Plugin/wiki#integration)
+
+
+
+
+
+
+
+* [Getting started](https://github.com/Flymob/Android-SDK/wiki#getting-started)
+    * [Requirements and Dependencies](https://github.com/Flymob/Android-SDK/wiki#requirements-and-dependencies)
+    * [Proguard](https://github.com/Flymob/Android-SDK/wiki#proguard)
+* [Integration](https://github.com/Flymob/Android-SDK/wiki#integration)
+    * [Gradle (jcenter)](https://github.com/Flymob/Android-SDK/wiki#gradle-jcenter)
+    * [Jar integration](https://github.com/Flymob/Android-SDK/wiki#jar-integration)
 
 Getting started
 =====
@@ -19,7 +29,7 @@ If you use proguard, add this to your proguard file:
 
 Integration
 =====
-gradle (jcenter)
+Gradle (jcenter)
 -----------------------
 Just add lines below to your dependencies:
 ```xml
