@@ -131,11 +131,114 @@ mFlyMobInterstitial.addListener(new IFlyMobInterstitialListener() {
 ```
 4.Now you can display your ad.
 
-Use load() to load add. And show() for showing it.
+Use **load()** to load add. And **show()** for showing it.
 You should follow the following steps:
 
-* In your onCreate() method, call load() to begin prefetching the ad. It’s important to fetch interstitial ad content before you plan to show it, since it often incorporates rich media and may take some time to load. We suggest prefetching when your Activity is first created, but you may also choose to do it based on events in your app, like beginning a game level.
-* When you receive load in your listener, you can display your ad. Also you can check if your ad is loaded by isLoaded(). If the ad was loaded, but expired by time, you'll receive expired event in your listener.
+* In your onCreate() method, call **load()** to begin prefetching the ad. It’s **important to fetch interstitial** ad content before you plan to show it, since it often incorporates rich media and may take some time to load. We suggest prefetching when your Activity is first created, but you may also choose to do it based on events in your app, like beginning a game level.
+* When you receive load in your listener, you can display your ad. Also you can check if your ad is loaded by **isLoaded()**. If the ad was loaded, but expired by time, you'll receive expired event in your listener.
 * You can add logic to the other interstitial lifecycle methods to handle what should happen when your user interacts with the ad.
-* Don't forget to call onDestroy() on the interstitial in your Activity’s onDestroy method (use onDestroyView for fragment).
+* Don't forget to call **onDestroy()** on the interstitial in your Activity’s onDestroy method (use onDestroyView for fragment).
 * You can enable writing logs by FlyMob.setDebugMode(true). By default it is switched off.
+
+Your completed Activity code should look something like this:
+```java
+public class InterstitialActivity extends AppCompatActivity {
+    Toolbar mToolBar;
+    View mButtonLoad;
+    View mButtonShow;
+    FlyMobInterstitial mFlyMobInterstitial;
+    private static final int ZONE_ID = 605778;
+ 
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_interstitial);
+        mToolBar = (Toolbar) findViewById(R.id.toolbar);
+        setSupportActionBar(mToolBar);
+ 
+        mButtonLoad = findViewById(R.id.button_load);
+        mButtonShow = findViewById(R.id.button_show);
+ 
+        initInterstitial();
+ 
+        //To ensure a smooth experience, you should pre-fetch the content as soon
+        // as your Activity is created, then display it if the fetch was successful.
+        loadInterstitial();
+ 
+        mButtonLoad.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                loadInterstitial();
+            }
+        });
+ 
+        mButtonShow.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                mButtonShow.setEnabled(false);
+                if (mFlyMobInterstitial.isLoaded()) {
+                    mFlyMobInterstitial.show();
+                }
+            }
+        });
+    }
+ 
+    private void loadInterstitial() {
+        mButtonShow.setEnabled(false);
+        mFlyMobInterstitial.load();
+    }
+ 
+    private void initInterstitial() {
+        mFlyMobInterstitial = new FlyMobInterstitial(this, ZONE_ID);
+        mFlyMobInterstitial.addListener(new IFlyMobInterstitialListener() {
+            @Override
+            public void loaded(FlyMobInterstitial interstitial) {
+                showMessage("loaded");
+                mButtonShow.setEnabled(true);
+            }
+ 
+            @Override
+            public void failed(FlyMobInterstitial interstitial, FailResponse response) {
+                showMessage("failed " + response.getResponseString());
+            }
+ 
+            @Override
+            public void shown(FlyMobInterstitial interstitial) {
+                showMessage("shown");
+            }
+ 
+            @Override
+            public void clicked(FlyMobInterstitial interstitial) {
+                showMessage("clicked");
+            }
+ 
+            @Override
+            public void closed(FlyMobInterstitial interstitial) {
+                showMessage("closed");
+            }
+ 
+            @Override
+            public void expired(FlyMobInterstitial interstitial) {
+                showMessage("expired");
+                loadInterstitial();
+            }
+        });
+    }
+ 
+    @Override
+    protected void onDestroy() {
+        if (mFlyMobInterstitial != null) {
+            mFlyMobInterstitial.onDestroy();
+            mFlyMobInterstitial = null;
+        }
+        super.onDestroy();
+    }
+ 
+    public void showMessage(String message) {
+        Toast toast = Toast.makeText(this, message, Toast.LENGTH_SHORT);
+        toast.setGravity(Gravity.CENTER_HORIZONTAL | Gravity.BOTTOM, 0, 70);
+        toast.show();
+    }
+}
+```
+_See our sample app code. _
