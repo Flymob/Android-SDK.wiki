@@ -276,3 +276,66 @@ MoPub Mediation
 The result will be as shown below:
 
 ![3](https://cloud.githubusercontent.com/assets/6950591/16112143/206da2f6-33c7-11e6-9ad6-4b99741fbeba.png)
+
+NativeAd
+=====
+
+1.The FlyMob SDK provides a custom class, FlyMobNativeAd, that handles loading and util functions for native ads.
+
+In the Activity in which you want to show the NativeAd, declare a FlyMobNativeAd instance variable:
+```java
+FlyMobNativeAd mFlyMobNativeAd;
+```
+2.Instantiate the FlyMobNativeAd using the context and the zoneId:
+```java
+mFlyMobNativeAd = new FlyMobNativeAd(this, YOUR_ZONE_ID/*613296*/); 
+```
+3.Add listener to your FlyMobNativeAd (you can add more than one listener if it is necessary):
+```java
+mFlyMobNativeAd.addListener(new IFlyMobNativeAdListener() {
+ 
+    @Override
+    public void loaded(FlyMobNativeAd nativeAd) {
+        //now you can display the add
+    }
+ 
+    @Override
+    public void failed(FlyMobNativeAd nativeAd, FailResponse response) {
+    }
+ 
+    @Override
+    public void shown(FlyMobNativeAd nativeAd) {
+    }
+ 
+    @Override
+    public void clickUrlOpened(FlyMobNativeAd nativeAd) {
+    }
+ 
+    @Override
+    public void expired(FlyMobNativeAd nativeAd) {
+    }
+
+});
+```
+
+4.Now you can display your ad.
+
+Use **load()** to load ad. You can set if sdk should **preload** image and icon or not, use **preloadImage(boolean preload)** and **preloadIcon(boolean preload)** before load. By default image and icon are loaded.
+
+When you receive **loaded** in your listener, you can get all the necessary data from your FlyMobNativeAd object.
+
+NativeAd data and how to get it:
+* title (String) - use **getTitle()**
+* text (String) - use **getText()**
+* rating (float) - use **getRating()**
+* cta (call to action, String) - use **getCta()**
+* image (Bitmap - 1200x627)
+You can set if sdk should **preload** image or not (depending on your needs and design) use **preloadImage(boolean preload)** to turn on and off preloading. By default it is turned on.
+* When the Ad is loaded you should use **displayImage(yourImageView)** to display image. Anyway if for some reason you can't use such method, you can get urlString by **getImageUrl()** (don't forget to set **preloadImage(false)** in this case). 
+We recommend always use **displayImage**. 
+**displayImage** asynchronously load image and cash it in memory even if **preloadImage** is set to false.
+* icon (Bimap - 80x80)
+* You can set if sdk should preload icon or not (depending on your needs and design) use preloadIcon(boolean preload) to turn on and off preloading. By default it is turned on.
+* When the Ad is loaded you should use displayImage(yourImageView) to display icon. Anyway if for some reason you can't use such method, you can get urlString by getIconUrl() (don't forget to set preloadIcon(false) in this case). 
+We recommend always use displayImage. 
+displayIcon asynchronously load icon and cash it in memory even if preloadIcon is set to false.
