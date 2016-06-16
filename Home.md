@@ -334,10 +334,17 @@ NativeAd data and how to get it:
 You can set if sdk should **preload** image or not (depending on your needs and design) use **preloadImage(boolean preload)** to turn on and off preloading. By default it is turned on.
 
 When the Ad is loaded you should use **displayImage(yourImageView)** to display image. Anyway if for some reason you can't use such method, you can get urlString by **getImageUrl()** (don't forget to set **preloadImage(false)** in this case). 
+
 We recommend always use **displayImage**. 
+
 **displayImage** asynchronously load image and cash it in memory even if **preloadImage** is set to false.
+
 * icon (Bimap - 80x80)
-* You can set if sdk should preload icon or not (depending on your needs and design) use preloadIcon(boolean preload) to turn on and off preloading. By default it is turned on.
-* When the Ad is loaded you should use displayImage(yourImageView) to display icon. Anyway if for some reason you can't use such method, you can get urlString by getIconUrl() (don't forget to set preloadIcon(false) in this case). 
+
+You can set if sdk should preload icon or not (depending on your needs and design) use **preloadIcon(boolean preload)** to turn on and off preloading. By default it is turned on.
+
+When the Ad is loaded you should use **displayImage(yourImageView)** to display icon. Anyway if for some reason you can't use such method, you can get urlString by **getIconUrl()** (don't forget to set **preloadIcon(false)** in this case). 
+
 We recommend always use displayImage. 
-displayIcon asynchronously load icon and cash it in memory even if preloadIcon is set to false.
+
+**displayIcon** asynchronously load icon and cash it in memory even if **preloadIcon** is set to false.
