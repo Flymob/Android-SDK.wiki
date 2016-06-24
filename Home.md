@@ -30,7 +30,7 @@ Gradle (jcenter)
 -----------------------
 Just add lines below to your dependencies:
 ```xml
-compile 'com.flymob:FlyMobSdk:1.3.2'
+compile 'com.flymob:FlyMobSdk:1.3.3'
 //You should compile your app against the Google Play Services Library in order to use
 //the Android Advertising ID instead of the device ID, as required by Google.
 compile 'com.google.android.gms:play-services-ads:8.4.0'
@@ -354,32 +354,22 @@ We recommend always use **displayImage**.
 **displayIcon** asynchronously load icon and cash it in memory even if **preloadIcon** is set to false.
 ***
 
-5.Now you should register your NativeAd container view by **registerView(ViewGroup)**. 
-
-If you use ListView, GridView, RecyclerView or any other design, where you want to show one add more than one time on the screen, you should call **registerView** for every container (see sample app).
+5.In order to enable handle the impression and the click automatically you must register the ad's view with the FlyMobNativeAd instance. You should call **registerView(View)**.
+If you use ListView, GridView, RecyclerView or any other design, where you want to show one add more than one time on the screen, you should call registerView for every container (see sample app).
+If you you re-use the view to show different ads, make sure to call unregisterView before registering the same view with a different instance of FlyMobNativeAd (see sample app).
 
 ***
 **IMPORTANT:** 
-if your NativeAd container will not be registered by **registerView**, ad impression will not be counted (It is thought that ad was shown, if it was on the screen at least **1** second).
+If your NativeAd container will not be registered by **registerView**, ad impression will not be counted. (It is thought that ad was shown, if it was on the screen at least 1 second).
 ***
-
-6.You should open Ad link by **openClickUrl()**.
-
-You can check if opening the url is possible or not by **canOpenClickUrl()**.
-```java
-if (mFlyMobNativeAd.canOpenClickUrl()) {
-    mFlyMobNativeAd.openClickUrl();
-}
-```
-
-7.Don't forget to call **onDestroy()** on the NativeAd in your Activity’s onDestroy method (use onDestroyView for fragment).
+6.Don't forget to call **onDestroy()** on the NativeAd in your Activity’s onDestroy method (use onDestroyView for fragment).
 
 Your completed code for displaying ad, can look something like this:
 ```java
-...
-    @Override
-    public void loaded(FlyMobNativeAd nativeAd) {
-        ToastHelper.showMessage(NativeAdActivity.this, "loaded");
+...	
+        @Override
+        public void loaded(FlyMobNativeAd nativeAd) {
+            ToastHelper.showToast(NativeAdActivity.this, "loaded");
         LayoutInflater layoutInflater = LayoutInflater.from(NativeAdActivity.this);
         ViewGroup nativeAdView = (ViewGroup) layoutInflater.inflate(R.layout.native_ad, null);
         TextView title = (TextView) nativeAdView.findViewById(R.id.title);
@@ -388,34 +378,23 @@ Your completed code for displaying ad, can look something like this:
         Button openUrlButton = (Button) nativeAdView.findViewById(R.id.button_open_url);
         ImageView icon = (ImageView) nativeAdView.findViewById(R.id.icon);
         ImageView image = (ImageView) nativeAdView.findViewById(R.id.image);
- 
+
         title.setText(mFlyMobNativeAd.getTitle());
         text.setText(mFlyMobNativeAd.getText());
         rating.setText(String.format(getString(R.string.rating), mFlyMobNativeAd.getRating()));
         openUrlButton.setText(mFlyMobNativeAd.getCta());
- 
-        View.OnClickListener openClickListener = new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                if (mFlyMobNativeAd.canOpenClickUrl()) {
-                    mFlyMobNativeAd.openClickUrl();
-                }
-            }
-        };
- 
-        openUrlButton.setOnClickListener(openClickListener);
-        image.setOnClickListener(openClickListener);
- 
+
         mFlyMobNativeAd.displayIcon(icon);
         mFlyMobNativeAd.displayImage(image);
- 
-        //If you don't call registerView, impression will not be counted!
-        mFlyMobNativeAd.registerView(nativeAdView);
- 
+
+        //If you don't call registerView, impression and click will not work!
+        mFlyMobNativeAd.registerView(openUrlButton);
+        mFlyMobNativeAd.registerView(image);
+
         mNativeAdPlace.removeAllViews();
         mNativeAdPlace.addView(nativeAdView, new FrameLayout.LayoutParams(
-                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
-    }
+                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.WRAP_CONTENT));
+        }
 ...
 ```
 <i>See our sample app code.</i>
