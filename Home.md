@@ -355,7 +355,9 @@ We recommend always use **displayImage**.
 ***
 
 5.In order to enable handle the impression and the click automatically you must register the ad's view with the FlyMobNativeAd instance. You should call **registerView(View)**.
+
 If you use ListView, GridView, RecyclerView or any other design, where you want to show one add more than one time on the screen, you should call registerView for every container (see sample app).
+
 If you you re-use the view to show different ads, make sure to call unregisterView before registering the same view with a different instance of FlyMobNativeAd (see sample app).
 
 ***
