@@ -270,6 +270,7 @@ AdMob Mediation
 * **Class Name:** com.google.ads.mediation.FlyMobInterstitialCustomEvent
 * **Label:** Enter the name for the custom event. This is used in reporting and cannot be changed later.
 * **Parameter:** YOUR_ZONE_ID - 605778 for example
+![screen shot 2016-06-27 at 13 09 21](https://cloud.githubusercontent.com/assets/6950591/16378043/853c3ace-3c7a-11e6-94fd-d3bff7a6deae.png)
 
 MoPub Mediation
 -----------------------
