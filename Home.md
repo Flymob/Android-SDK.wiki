@@ -102,7 +102,7 @@ Follow the [instructions](https://developers.google.com/android/guides/setup) on
 
 Interstitial
 =====
-1. The FlyMob SDK provides a custom class, FlyMobInterstitial, that handles fetching and displaying fullscreen interstitial ads.
+1.The FlyMob SDK provides a custom class, FlyMobInterstitial, that handles fetching and displaying fullscreen interstitial ads.
 
 To ensure a **smooth** experience, you **should pre-fetch** the content **as soon as your Activity is created**, then display it if the fetch was successful.
 
@@ -110,11 +110,11 @@ In the Activity in which you want to show the interstitial ad, declare a FlyMobI
 ```java
 FlyMobInterstitial mFlyMobInterstitial;
 ```
-2. In your Activity’s onCreate() method, instantiate the FlyMobInterstitial using the context and the zoneId (use onCreateView for fragment):
+2.In your Activity’s onCreate() method, instantiate the FlyMobInterstitial using the context and the zoneId (use onCreateView for fragment):
 ```java
 mFlyMobInterstitial = new FlyMobInterstitial(this, YOUR_ZONE_ID/*605778 for example*/);
 ```
-3. Add listener to your FlyMobInterstitial (you can add more than one listener if it is necessary):
+3.Add listener to your FlyMobInterstitial (you can add more than one listener if it is necessary):
 ```java
 mFlyMobInterstitial.addListener(new IFlyMobInterstitialListener() {
     @Override
@@ -142,7 +142,7 @@ mFlyMobInterstitial.addListener(new IFlyMobInterstitialListener() {
     }
 });
 ```
-4. Now you can display your ad.
+4.Now you can display your ad.
 
 Use **load()** to load add. And **show()** for showing it.
 You should follow the following steps:
