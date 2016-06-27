@@ -255,6 +255,9 @@ public class InterstitialActivity extends AppCompatActivity {
 ```
 <i>See our sample app code.</i>
 
+AdMob Mediation
+-----------------------
+
 MoPub Mediation
 -----------------------
 
