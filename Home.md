@@ -259,6 +259,17 @@ public class InterstitialActivity extends AppCompatActivity {
 AdMob Mediation
 -----------------------
 
+1. Sign in to your AdMob account at https://apps.admob.com.
+2. Click the **Monetize** tab.
+3. Under **All apps** on the left-hand side, select the app you want to update.
+4. Click the link in the **Mediation** column to the right of the ad unit you want to modify. 
+5. Click **+ New ad network**.
+6. Click **+ Custom event**.
+7. Provide the following details:
+* **Class Name:** com.google.ads.mediation.FlyMobInterstitialCustomEvent
+* **Label:** Enter the name for the custom event. This is used in reporting and cannot be changed later.
+* **Parameter:** YOUR_ZONE_ID - 605778 for example
+
 MoPub Mediation
 -----------------------
 
