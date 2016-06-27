@@ -266,6 +266,7 @@ AdMob Mediation
 5. Click **+ New ad network**.
 6. Click **+ Custom event**.
 7. Provide the following details:
+
 * **Class Name:** com.google.ads.mediation.FlyMobInterstitialCustomEvent
 * **Label:** Enter the name for the custom event. This is used in reporting and cannot be changed later.
 * **Parameter:** YOUR_ZONE_ID - 605778 for example
