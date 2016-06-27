@@ -22,6 +22,12 @@ If you use proguard, add this to your proguard file:
 ```xml
 -keep public class com.flymob.sdk.common.** { public *; }
 -keep public class com.mopub.mobileads.* { public *; }
+ 
+-dontwarn com.inmobi.**
+-dontwarn com.facebook.**
+-dontwarn com.applovin.**
+-dontwarn com.amazon.**
+-dontwarn com.chartboost.**
 ```
 
 Integration
@@ -30,7 +36,7 @@ Gradle (jcenter)
 -----------------------
 Just add lines below to your dependencies:
 ```xml
-compile 'com.flymob:FlyMobSdk:1.3.3'
+compile 'com.flymob:FlyMobSdk:1.3.4'
 //You should compile your app against the Google Play Services Library in order to use
 //the Android Advertising ID instead of the device ID, as required by Google.
 compile 'com.google.android.gms:play-services-ads:8.4.0'
