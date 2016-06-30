@@ -45,7 +45,7 @@ compile 'com.google.android.gms:play-services-ads:8.4.0'
 
 Jar integration
 -----------------------
-1.Get latest sdk and add it to your project. https://github.com/Flymob/Android-SDK/tree/master/lib
+1.Get latest sdk and add it to your project (https://github.com/Flymob/Android-SDK/tree/master/lib).
 
 2.Upgrade your Android Manifest (add all permissions, activities and services):
 ```xml
