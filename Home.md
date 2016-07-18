@@ -94,7 +94,8 @@ Jar integration
 ```
 **Important:** Replace ${applicationId} by your package name if you are not using gradle.
 
-**Note:** ACCESS_COARSE_LOCATION or ACCESS_FINE_LOCATION are only needed if you want the device to automatically send the user's location for targeting.
+**Note:** ACCESS_COARSE_LOCATION or ACCESS_FINE_LOCATION are only needed if you want the device to automatically send the user's location for targeting (not required).
+WRITE_EXTERNAL_STORAGE is only needed for mraid banners, with save picture function (not required).
 
 3.Add Google Play Sevices
 Follow the [instructions](https://developers.google.com/android/guides/setup) on the Android Developer Site for setting up Google Play Services. We recommend always using the latest version of Google Play Services.
