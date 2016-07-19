@@ -38,7 +38,7 @@ Gradle (jcenter)
 -----------------------
 Just add lines below to your dependencies:
 ```xml
-compile 'com.flymob:FlyMobSdk:1.3.5'
+compile 'com.flymob:FlyMobSdk:1.3.7'
 //You should compile your app against the Google Play Services Library in order to use
 //the Android Advertising ID instead of the device ID, as required by Google.
 compile 'com.google.android.gms:play-services-ads:8.4.0'
