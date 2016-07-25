@@ -102,7 +102,9 @@ Jar integration
 -----------------------
 1.Get latest sdk and add it to your project (https://github.com/Flymob/Android-SDK/tree/master/lib).
 
-2.Upgrade your Android Manifest (add all permissions, activities and services):
+2.Integrate AdMob, integrate MoPub (follow their integration guides).
+
+3.Upgrade your Android Manifest (add all permissions, activities and services):
 ```xml
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
