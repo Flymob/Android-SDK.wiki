@@ -50,7 +50,7 @@ Integration
 =====
 Gradle (jcenter)
 -----------------------
-1 Add lines below to your dependencies:
+1. Add lines below to your dependencies:
 ```xml
 compile 'com.flymob:FlyMobSdk:1.3.8'
 //Admob
@@ -64,7 +64,7 @@ compile('com.mopub:mopub-sdk:4.5.1@aar') {
 }
 ```
 
-2.Upgrade your Android Manifest (add all permissions, activities and services):
+2. Upgrade your Android Manifest (add all permissions, activities and services):
 ```xml
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
