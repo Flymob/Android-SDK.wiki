@@ -37,7 +37,7 @@ Integration
 =====
 Gradle (jcenter)
 -----------------------
-Just add lines below to your dependencies:
+1 Add lines below to your dependencies:
 ```xml
 compile 'com.flymob:FlyMobSdk:1.3.8'
 //Admob
@@ -49,6 +49,41 @@ compile 'com.google.android.gms:play-services-ads:9.2.0'
 compile('com.mopub:mopub-sdk:4.5.1@aar') {
     transitive = true
 }
+```
+
+2.Upgrade your Android Manifest (add all permissions, activities and services):
+```xml
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application>
+        <!--AdMob-->
+        <activity
+            android:name="com.google.android.gms.ads.AdActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
+            android:theme="@android:style/Theme.Translucent" />
+        <!--AdMob end-->
+
+        <!--MoPub-->
+        <activity
+            android:name="com.mopub.mobileads.MoPubActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity
+            android:name="com.mopub.mobileads.MraidActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity
+            android:name="com.mopub.common.MoPubBrowser"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity
+            android:name="com.mopub.mobileads.MraidVideoPlayerActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+        <!--MoPub end-->
+    </application>
+</manifest>
+
 ```
 
 Jar integration
