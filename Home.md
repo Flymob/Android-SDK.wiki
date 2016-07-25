@@ -83,7 +83,6 @@ compile('com.mopub:mopub-sdk:4.5.1@aar') {
         <!--MoPub end-->
     </application>
 </manifest>
-
 ```
 
 Jar integration
@@ -131,6 +130,32 @@ Jar integration
         <service
             android:name="com.flymob.sdk.common.server.FlyMobService"
             android:exported="false" />
+        
+        <!--AdMob-->
+        <activity
+            android:name="com.google.android.gms.ads.AdActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
+            android:theme="@android:style/Theme.Translucent" />
+        <!--AdMob end-->
+
+        <!--MoPub-->
+        <activity
+            android:name="com.mopub.mobileads.MoPubActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity
+            android:name="com.mopub.mobileads.MraidActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity
+            android:name="com.mopub.common.MoPubBrowser"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity
+            android:name="com.mopub.mobileads.MraidVideoPlayerActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+        <!--MoPub end-->
     </application>
 </manifest>
 ```
