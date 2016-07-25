@@ -22,7 +22,6 @@ Proguard
 If you use proguard, add this to your proguard file:
 ```xml
 -keep public class com.flymob.sdk.common.** { public *; }
--keep public class com.flymob.sample.** { public *; }
 
 #AdMob
 -keep public class com.google.android.gms.ads.** {
