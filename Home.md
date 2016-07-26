@@ -33,7 +33,7 @@ If you use proguard, add this to your proguard file:
 -keep public class com.mopub.mobileads.* { public *; }
 
 # Facebook
--keep public class com.facebook.**
+-keep public class com.facebook.** { public *; }
 
 -dontwarn com.inmobi.**
 -dontwarn com.applovin.**
