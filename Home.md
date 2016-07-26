@@ -94,7 +94,8 @@ compile('com.mopub:mopub-sdk:4.5.1@aar') {
         <!--MoPub end-->
 
         <!--Facebook-->
-        <activity android:name="com.facebook.ads.InterstitialAdActivity" android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity android:name="com.facebook.ads.InterstitialAdActivity"
+        android:configChanges="keyboardHidden|orientation|screenSize" />
         <!--Facebook end-->
     </application>
 </manifest>
@@ -173,7 +174,8 @@ Jar integration
         <!--MoPub end-->
        
         <!--Facebook-->
-        <activity android:name="com.facebook.ads.InterstitialAdActivity" android:configChanges="keyboardHidden|orientation|screenSize" />
+        <activity android:name="com.facebook.ads.InterstitialAdActivity"
+        android:configChanges="keyboardHidden|orientation|screenSize" />
         <!--Facebook end-->
     </application>
 </manifest>
