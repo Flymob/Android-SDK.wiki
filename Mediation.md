@@ -1,7 +1,7 @@
 AdMob Mediation Adapter
 -----------------------
 
-Admob adapter for FlyMob is included in SDK.
+Admob adapter for FlyMob is included in the SDK.
 
 1. Sign in to your AdMob account at https://apps.admob.com.
 2. Click the **Monetize** tab.
@@ -20,7 +20,7 @@ Admob adapter for FlyMob is included in SDK.
 MoPub Mediation Adapter
 -----------------------
 
-MoPub adapter for FlyMob is included in SDK.
+MoPub adapter for FlyMob is included in the SDK.
 
 1.Integrate MoPub Sdk. Follow their [integration guide](https://github.com/mopub/mopub-android-sdk).
 
