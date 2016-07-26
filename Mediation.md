@@ -22,11 +22,7 @@ MoPub Mediation Adapter
 
 MoPub adapter for FlyMob is included in the SDK.
 
-1.Integrate MoPub Sdk. Follow their [integration guide](https://github.com/mopub/mopub-android-sdk).
-
-2.Integrate FlyMob Sdk. Read Getting started.
-
-3.Create Custom Native Network in your MoPub account.
+1.Create Custom Native Network in your MoPub account.
 
 * Click "Add a Network" in Networks section.
 
@@ -36,9 +32,9 @@ MoPub adapter for FlyMob is included in the SDK.
 
 ![2](https://cloud.githubusercontent.com/assets/6950591/16112142/206da378-33c7-11e6-8871-795c43eb874f.png)
 
-4.Fill "Custom Event Class" field with **com.mopub.mobileads.MoPubInterstitialProxy**
+2.Fill "Custom Event Class" field with **com.mopub.mobileads.MoPubInterstitialProxy**
 
-5.Provide FlyMob zoneId for "Custom Event Class Data":
+3.Provide FlyMob zoneId for "Custom Event Class Data":
 
 ```json
 {"zone_id":YOUR_ZONE_ID}
