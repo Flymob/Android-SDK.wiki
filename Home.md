@@ -5,7 +5,7 @@
     * [Gradle (jcenter)](https://github.com/Flymob/Android-SDK/wiki#gradle-jcenter)
     * [Jar integration](https://github.com/Flymob/Android-SDK/wiki#jar-integration)
 * [Interstitial](https://github.com/Flymob/Android-SDK/wiki#interstitial)
-    * [Mediation](https://github.com/Flymob/Android-SDK/wiki/Mediation-Adapters)
+    * [Mediation Adapters](https://github.com/Flymob/Android-SDK/wiki/Mediation-Adapters)
 * [NativeAd](https://github.com/Flymob/Android-SDK/wiki#nativead)
 
 
