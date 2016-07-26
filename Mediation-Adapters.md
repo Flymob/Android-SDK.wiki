@@ -1,5 +1,5 @@
-* [AdMob Mediation Adapter](https://github.com/Flymob/Android-SDK/wiki#admob-mediation-adapter)
-* [MoPub Mediation Adapter](https://github.com/Flymob/Android-SDK/wiki#mopub-mediation-adapter)
+* [AdMob Mediation Adapter](https://github.com/Flymob/Android-SDK/Mediation-Adapters#admob-mediation-adapter)
+* [MoPub Mediation Adapter](https://github.com/Flymob/Android-SDK/Mediation-Adapters#mopub-mediation-adapter)
 
 AdMob Mediation Adapter
 -----------------------
