@@ -135,7 +135,9 @@ Jar integration
         android:protectionLevel="signature" />
     <uses-permission android:name="${applicationId}.flymob.sdk.broadcast" />
  
- 
+    <!--override facebook min sdk version 11 to our min sdk version-->
+    <uses-sdk tools:overrideLibrary="com.facebook.ads" />
+
     <application>
         <activity
             android:name="com.flymob.sdk.common.ads.interstitial.activity.FlyMobActivity"
