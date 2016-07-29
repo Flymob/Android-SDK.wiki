@@ -126,7 +126,9 @@ Jar integration
     <uses-feature
         android:name="android.hardware.location.gps"
         android:required="false" />
- 
+    
+    <!--Custom permissions with signature level protection do not stop the auto-update 
+    from Google Play Store.-->
     <permission
         android:name="${applicationId}.flymob.sdk.broadcast"
         android:label="FlyMob sdk permission"
