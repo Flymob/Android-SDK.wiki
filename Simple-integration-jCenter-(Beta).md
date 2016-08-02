@@ -13,3 +13,5 @@ compile('com.mopub:mopub-sdk:4.5.1@aar') {
 ```
 
 That's all you need.
+
+**Note:** FlyMob Sdk includes classes of: Facebook. So remove any dependences on these ad networks, if you have them in your project to avoid conflicts.
