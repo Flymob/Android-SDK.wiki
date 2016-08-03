@@ -93,7 +93,7 @@ compile('com.mopub:mopub-sdk:4.5.1@aar') {
 }
 ```
 
-2.Download Facebook SDK https://developers.facebook.com/docs/android, add it to your project (add AudienceNetwork/bin/AudienceNetwork.aar)
+2.Download Facebook SDK https://github.com/Flymob/Android-SDK/tree/master/third%20party%20libraries, add it to your project.
 
 3.Upgrade your Android Manifest (add all permissions, activities and services):
 ```xml
@@ -229,7 +229,7 @@ Follow the [instructions](https://developers.google.com/android/guides/setup) on
 
 4.Add MoPub to your project. Follow the [instructions](https://github.com/mopub/mopub-android-sdk/wiki/Getting-Started).
 
-5.Download Facebook SDK https://developers.facebook.com/docs/android, add it to your project (add AudienceNetwork/bin/AudienceNetwork.aar)
+5.Download Facebook SDK https://github.com/Flymob/Android-SDK/tree/master/third%20party%20libraries, add it to your project.
 
 6.You can enable detailed logs by setting FlyMob.setDebugMode(true), or creating empty folder **FlyMobSdkLog** in the root of the external storage of the device.
 
