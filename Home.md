@@ -258,6 +258,7 @@ mFlyMobInterstitial.addListener(new IFlyMobInterstitialListener() {
  
     @Override
     public void failed(FlyMobInterstitial interstitial, FailResponse response) {
+       ///response.getResponseString() will be "NO FILL", if there is no ads for the device.
     }
  
     @Override
