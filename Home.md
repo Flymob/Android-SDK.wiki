@@ -417,6 +417,7 @@ mFlyMobNativeAd.addListener(new IFlyMobNativeAdListener() {
  
     @Override
     public void failed(FlyMobNativeAd nativeAd, FailResponse response) {
+       ///response.getResponseString() will be "NO FILL", if there is no ads for the device.
     }
  
     @Override
