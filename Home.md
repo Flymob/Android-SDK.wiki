@@ -81,7 +81,7 @@ Gradle (jcenter)
 -----------------------
 1.Add lines below to your dependencies:
 ```xml
-compile 'com.flymob:FlyMobSdk:1.4.2'
+compile 'com.flymob:FlyMobSdk:1.4.7'
 //Admob
 //You should compile your app against the Google Play Services Library in order to use
 //the Android Advertising ID instead of the device ID, as required by Google.
@@ -258,7 +258,7 @@ mFlyMobInterstitial.addListener(new IFlyMobInterstitialListener() {
  
     @Override
     public void failed(FlyMobInterstitial interstitial, FailResponse response) {
-       ///response.getResponseString() will be "NO FILL", if there is no ads for the device.
+       //response.getStatusCode() will be 204 (response.getResponseString() will be "NO FILL"), if there is no ads for the device.
     }
  
     @Override
@@ -417,7 +417,7 @@ mFlyMobNativeAd.addListener(new IFlyMobNativeAdListener() {
  
     @Override
     public void failed(FlyMobNativeAd nativeAd, FailResponse response) {
-       ///response.getResponseString() will be "NO FILL", if there is no ads for the device.
+       //response.getStatusCode() will be 204 (response.getResponseString() will be "NO FILL"), if there is no ads for the device.
     }
  
     @Override
