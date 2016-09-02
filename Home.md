@@ -338,6 +338,7 @@ public class InterstitialActivity extends AppCompatActivity {
     }
  
     private void initInterstitial() {
+        //Some Ad networks need Activity's context, so pass here Activity's context, if it is possible!
         mFlyMobInterstitial = new FlyMobInterstitial(this, ZONE_ID);
         mFlyMobInterstitial.addListener(new IFlyMobInterstitialListener() {
             @Override
@@ -404,6 +405,7 @@ FlyMobNativeAd mFlyMobNativeAd;
 ```
 2.Instantiate the FlyMobNativeAd using the context and the zoneId:
 ```java
+//Some Ad networks need Activity's context, so pass here Activity's context, if it is possible!
 mFlyMobNativeAd = new FlyMobNativeAd(this, YOUR_ZONE_ID/*613296*/); 
 ```
 3.Add listener to your FlyMobNativeAd (you can add more than one listener if it is necessary):
