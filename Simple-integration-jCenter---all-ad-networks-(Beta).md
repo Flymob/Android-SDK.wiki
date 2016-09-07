@@ -16,4 +16,4 @@ compile 'com.amazon.android:mobile-ads:5.+'
 
 That's all you need.
 
-**Note:** FlyMob Sdk includes classes of: Facebook, AppLovin, Chartboost, InMobi, Avocarot, UnityAds, Adcolony, Vungle. So remove any dependences on these ad networks, if you have them in your project to avoid conflicts.
+**Note:** FlyMob Sdk includes classes of: Facebook, AppLovin, Chartboost, InMobi, Avocarot, Adcolony, Vungle. So remove any dependences on these ad networks, if you have them in your project to avoid conflicts.
