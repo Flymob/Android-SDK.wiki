@@ -14,7 +14,7 @@ compile('com.mopub:mopub-sdk:4.5.1@aar') {
 compile 'com.amazon.android:mobile-ads:5.+'
 ```
 
-2..Download unity-ads.aar
+2.Download unity-ads.aar
 [here](https://github.com/Flymob/Android-SDK/tree/master/third%20party%20libraries), add it to your project.
 
 That's all you need.
