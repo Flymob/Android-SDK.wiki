@@ -14,7 +14,8 @@ compile('com.mopub:mopub-sdk:4.5.1@aar') {
 compile 'com.amazon.android:mobile-ads:5.+'
 ```
 
-2.Integrate UnityAds http://unityads.unity3d.com/help/monetization/integration-guide-android
+2..Download UnityAds sdk
+[here](https://github.com/Flymob/Android-SDK/tree/master/third%20party%20libraries), add it to your project.
 
 That's all you need.
 
