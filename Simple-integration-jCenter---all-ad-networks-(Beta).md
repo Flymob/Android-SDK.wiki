@@ -14,6 +14,8 @@ compile('com.mopub:mopub-sdk:4.5.1@aar') {
 compile 'com.amazon.android:mobile-ads:5.+'
 ```
 
+2.Integrate UnityAds http://unityads.unity3d.com/help/monetization/integration-guide-android
+
 That's all you need.
 
 **Note:** FlyMob Sdk includes classes of: Facebook, AppLovin, Chartboost, InMobi, Avocarot, Adcolony, Vungle. So remove any dependences on these ad networks, if you have them in your project to avoid conflicts.
