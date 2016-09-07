@@ -65,8 +65,27 @@ If you use proguard, add this to your proguard file:
 -keep class com.google.android.gms.ads.** { *; }
 -keep public class com.google.ads.mediation.* { public *; }
 
+# Unity Ads
+-keepattributes JavascriptInterface
+-keepattributes SourceFile,LineNumberTable
+-keep class com.unity3d.ads.** { *; }
+-keep class com.applifier.** { *; }
+-dontwarn com.unity3d.ads.**
+
+# Adcolony
+-dontnote com.immersion.**
+-dontwarn android.webkit.**
+-dontwarn com.jirbo.adcolony.**
+
+# Vungle
+-keep class com.vungle.** { public *; }
+-keep class javax.inject.*
+-keepattributes *Annotation*, Signature
+-keep class dagger.*
+-dontwarn com.vungle.**
+
 # Legacy
--keep class org.apache.http.** { *; }
+-keep class org.apache.http.** { public *; }
 -dontwarn org.apache.http.**
 -dontwarn android.net.http.**
 
@@ -160,14 +179,6 @@ Jar integration
     <uses-feature
         android:name="android.hardware.location.gps"
         android:required="false" />
-    
-    <!--Custom permissions with signature level protection do not stop 
-    the auto-update from Google Play Store.-->
-    <permission
-        android:name="${applicationId}.flymob.sdk.broadcast"
-        android:label="FlyMob sdk permission"
-        android:protectionLevel="signature" />
-    <uses-permission android:name="${applicationId}.flymob.sdk.broadcast" />
  
     <!--override facebook min sdk version 11 to our min sdk version-->
     <uses-sdk tools:overrideLibrary="com.facebook.ads" />
@@ -218,10 +229,6 @@ Jar integration
     </application>
 </manifest>
 ```
-**Important:** Replace ${applicationId} by your package name if you are not using gradle.
-
-**Custom permissions with signature level protection do not stop the auto-update from Google Play Store.**
-
 **Note:** ACCESS_COARSE_LOCATION or ACCESS_FINE_LOCATION are only needed if you want the device to automatically send the user's location for targeting (not required).
 WRITE_EXTERNAL_STORAGE is only needed for mraid banners, with save picture function (not required).
 
