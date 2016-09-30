@@ -24,7 +24,7 @@ That's all you need.
 Rewarded video
 =====
 1.The FlyMob SDK provides a custom class, FlyMobRewardedVideo, that handles fetching and displaying rewarded videos.
-To ensure a smooth experience, you should pre-fetch the content as soon as your Activity is created, then display it if the fetch was successful.
+To ensure a **smooth** experience, you **should pre-fetch** the content as soon **as your Activity is created**, then display it if the fetch was successful.
 In the Activity in which you want to show the rewarded video, declare a FlyMobRewardedVideo instance variable:
 ```java
 FlyMobRewardedVideo mFlyMobRewardedVideo;
@@ -73,8 +73,8 @@ mFlyMobRewardedVideo.addListener(new IFlyMobRewardedVideoListener() {
 Use load() to load add. And show() for showing it.
 
 You should follow the following steps:
-* In your onCreate() method, call load() to begin prefetching the ad. It’s important to fetch rewarded video content before you plan to show it, since it often incorporates rich media and may take some time to load. We suggest prefetching when your Activity is first created, but you may also choose to do it based on events in your app, like beginning a game level.
-* When you receive load in your listener, you can display your ad. Also you can check if your ad is loaded by isLoaded(). If the ad was loaded, but expired by time, you'll receive expired event in your listener.
+* In your onCreate() method, call **load()** to begin prefetching the ad. **It’s important to fetch rewarded video** content before you plan to show it, since it often incorporates rich media and may take some time to load. We suggest prefetching when your Activity is first created, but you may also choose to do it based on events in your app, like beginning a game level.
+* When you receive load in your listener, you can display your ad. Also you can check if your ad is loaded by **isLoaded()**. If the ad was loaded, but **expired** by time, you'll receive expired event in your listener.
 * You can add logic to the other ad lifecycle methods to handle what should happen when your user interacts with the ad.
-* Don't forget to call onDestroy() on the FlyMobRewardedVideo in your Activity’s onDestroy method (use onDestroyView for fragment).
+* Don't forget to call **onDestroy()** on the FlyMobRewardedVideo in your Activity’s onDestroy method (use onDestroyView for fragment).
 * You can enable writing logs by FlyMob.setDebugMode(true). By default it is switched off.
