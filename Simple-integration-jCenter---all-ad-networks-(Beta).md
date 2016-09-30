@@ -78,3 +78,5 @@ You should follow the following steps:
 * You can add logic to the other ad lifecycle methods to handle what should happen when your user interacts with the ad.
 * Don't forget to call **onDestroy()** on the FlyMobRewardedVideo in your Activity’s onDestroy method (use onDestroyView for fragment).
 * You can enable writing logs by FlyMob.setDebugMode(true). By default it is switched off.
+
+Try our [sample app](https://github.com/Flymob/Android-SDK/tree/master/rewardedVideoDemoApp)
