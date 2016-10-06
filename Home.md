@@ -22,6 +22,7 @@ If you use proguard, add this to your proguard file:
 ```xml
 # FlyMob
 -keep public class com.flymob.sdk.common.** { public *; }
+-keepattributes EnclosingMethod
 
 # Facebook
 -dontwarn com.facebook.**
