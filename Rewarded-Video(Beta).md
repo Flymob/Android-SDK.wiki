@@ -14,12 +14,9 @@ compile('com.mopub:mopub-sdk:4.5.1@aar') {
 compile 'com.amazon.android:mobile-ads:5.+'
 ```
 
-2.Download unity-ads.aar
-[here](https://github.com/Flymob/Android-SDK/tree/master/third%20party%20libraries), add it to your project.
-
 That's all you need.
 
-**Note:** FlyMob Sdk includes classes of: Facebook, AppLovin, Chartboost, InMobi, Avocarot, Adcolony, Vungle. So remove any dependences on these ad networks, if you have them in your project to avoid conflicts.
+**Note:** FlyMob Sdk includes classes of: Facebook, AppLovin, Chartboost, InMobi, Avocarot, Adcolony, Vungle, UnityAds. So remove any dependences on these ad networks, if you have them in your project to avoid conflicts.
 
 Rewarded video
 =====
