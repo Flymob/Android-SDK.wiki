@@ -72,6 +72,7 @@ If you use proguard, add this to your proguard file:
 -keep class com.unity3d.ads.** { *; }
 -keep class com.applifier.** { *; }
 -dontwarn com.unity3d.ads.**
+-keep class android.webkit.JavascriptInterface {*;}
 
 # Adcolony
 -dontnote com.immersion.**
