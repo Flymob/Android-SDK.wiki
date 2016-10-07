@@ -114,7 +114,7 @@ compile('com.mopub:mopub-sdk:4.5.1@aar') {
 }
 ```
 
-2.Download Facebook SDK 
+2.Download Facebook SDK (audience-network.jar)
 [here](https://github.com/Flymob/Android-SDK/tree/master/third%20party%20libraries), add it to your project.
 
 3.Upgrade your Android Manifest (add all permissions, activities and services):
