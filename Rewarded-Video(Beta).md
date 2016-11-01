@@ -1,6 +1,6 @@
 1.Add lines below to your dependencies:
 ```xml
-compile 'com.flymob:FlyMobSdk:1.7.2'
+compile 'com.flymob:FlyMobSdk:1.7.4'
 //Admob
 //You should compile your app against the Google Play Services Library in order to use
 //the Android Advertising ID instead of the device ID, as required by Google.
