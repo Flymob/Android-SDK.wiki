@@ -107,11 +107,6 @@ compile 'com.flymob:FlyMobSdk:1.7.5'
 //You should compile your app against the Google Play Services Library in order to use
 //the Android Advertising ID instead of the device ID, as required by Google.
 compile 'com.google.android.gms:play-services-ads:8.4.0'
-
-//MoPub
-compile('com.mopub:mopub-sdk:4.5.1@aar') {
-    transitive = true
-}
 ```
 
 2.Download Facebook SDK (audience-network.jar)
