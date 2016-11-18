@@ -124,29 +124,14 @@ compile 'com.google.android.gms:play-services-ads:8.4.0'
             android:theme="@android:style/Theme.Translucent" />
         <!--AdMob end-->
 
-        <!--MoPub-->
-        <activity
-            android:name="com.mopub.mobileads.MoPubActivity"
-            android:configChanges="keyboardHidden|orientation|screenSize" />
-        <activity
-            android:name="com.mopub.mobileads.MraidActivity"
-            android:configChanges="keyboardHidden|orientation|screenSize" />
-        <activity
-            android:name="com.mopub.common.MoPubBrowser"
-            android:configChanges="keyboardHidden|orientation|screenSize" />
-        <activity
-            android:name="com.mopub.mobileads.MraidVideoPlayerActivity"
-            android:configChanges="keyboardHidden|orientation|screenSize" />
-
-        <meta-data
-            android:name="com.google.android.gms.version"
-            android:value="@integer/google_play_services_version" />
-        <!--MoPub end-->
-
         <!--Facebook-->
         <activity android:name="com.facebook.ads.InterstitialAdActivity"
         android:configChanges="keyboardHidden|orientation|screenSize" />
         <!--Facebook end-->
+
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
     </application>
 </manifest>
 ```
