@@ -106,15 +106,14 @@ Gradle (jcenter)
 -----------------------
 1.Add lines below to your dependencies:
 ```xml
-compile 'com.flymob:FlyMobSdk:1.7.5'
+compile 'com.flymob:FlyMobSdk:1.7.7'
 //Admob
 //You should compile your app against the Google Play Services Library in order to use
 //the Android Advertising ID instead of the device ID, as required by Google.
 compile 'com.google.android.gms:play-services-ads:8.4.0'
 ```
 
-2.Download Facebook SDK (audience-network.jar)
-[here](https://github.com/Flymob/Android-SDK/tree/master/third%20party%20libraries), add it to your project.
+2.Facebook SDK is already added.
 
 3.Upgrade your Android Manifest (add all permissions, activities and services):
 ```xml
@@ -188,25 +187,6 @@ Jar integration
             android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
             android:theme="@android:style/Theme.Translucent" />
         <!--AdMob end-->
-
-        <!--MoPub-->
-        <activity
-            android:name="com.mopub.mobileads.MoPubActivity"
-            android:configChanges="keyboardHidden|orientation|screenSize" />
-        <activity
-            android:name="com.mopub.mobileads.MraidActivity"
-            android:configChanges="keyboardHidden|orientation|screenSize" />
-        <activity
-            android:name="com.mopub.common.MoPubBrowser"
-            android:configChanges="keyboardHidden|orientation|screenSize" />
-        <activity
-            android:name="com.mopub.mobileads.MraidVideoPlayerActivity"
-            android:configChanges="keyboardHidden|orientation|screenSize" />
-
-        <meta-data
-            android:name="com.google.android.gms.version"
-            android:value="@integer/google_play_services_version" />
-        <!--MoPub end-->
        
         <!--Facebook-->
         <activity android:name="com.facebook.ads.InterstitialAdActivity"
@@ -221,12 +201,9 @@ WRITE_EXTERNAL_STORAGE is only needed for mraid banners, with save picture funct
 3.Add Google Play Sevices
 Follow the [instructions](https://developers.google.com/android/guides/setup) on the Android Developer Site for setting up Google Play Services. We recommend always using the latest version of Google Play Services.
 
-4.Add MoPub to your project. Follow the [instructions](https://github.com/mopub/mopub-android-sdk/wiki/Getting-Started).
+4. Facebook SDK is already added to jar. 
 
-5.Download Facebook SDK 
-[here](https://github.com/Flymob/Android-SDK/tree/master/third%20party%20libraries), add it to your project.
-
-6.You can enable detailed logs by setting FlyMob.setDebugMode(true), or creating empty folder **FlyMobSdkLog** in the root of the external storage of the device.
+5.You can enable detailed logs by setting FlyMob.setDebugMode(true), or creating empty folder **FlyMobSdkLog** in the root of the external storage of the device.
 
 Interstitial
 =====
