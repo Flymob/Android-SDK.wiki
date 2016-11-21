@@ -78,6 +78,7 @@ If you use proguard, add this to your proguard file:
 -dontnote com.immersion.**
 -dontwarn android.webkit.**
 -keep class com.adcolony.** { public *; }
+-dontwarn com.adcolony.**
 -keepclassmembers class * {
     @android.webkit.JavascriptInterface <methods>;
 }
