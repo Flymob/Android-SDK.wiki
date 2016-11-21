@@ -77,7 +77,10 @@ If you use proguard, add this to your proguard file:
 # Adcolony
 -dontnote com.immersion.**
 -dontwarn android.webkit.**
--dontwarn com.jirbo.adcolony.**
+-keep class com.adcolony.** { public *; }
+-keepclassmembers class * {
+    @android.webkit.JavascriptInterface <methods>;
+}
 
 # Vungle
 -keep class com.vungle.** { public *; }
