@@ -439,7 +439,7 @@ If you you re-use the view to show different ads, make sure to call **unregister
 
 ***
 **IMPORTANT:** 
-If your NativeAd container will not be registered by **registerView**, ad impression will not be counted. If you call **registerView** several times, the latter View is used. (It is thought that ad was shown, if it was on the screen at least 1 second).
+If your NativeAd container will not be registered by **registerView**, ad impression will not be counted (it is thought that ad was shown, if it was on the screen at least 1 second). If you call **registerView** several times, the latter View is used.
 ***
 6.Don't forget to call **onDestroy()** on the NativeAd in your Activity’s onDestroy method (use onDestroyView for fragment).
 
