@@ -27,6 +27,15 @@ If you use proguard, add this to your proguard file:
 # Facebook
 -dontwarn com.facebook.**
 -keep public class com.facebook.** { public *; }
+-keepclasseswithmembers class * {
+    *** *onError(...);
+}
+-keepclasseswithmembers class * {
+    *** *onAdLoaded(...);
+}
+-keepclasseswithmembers class * {
+    *** *onAdClicked(...);
+}
 
 # Amazon
 -keep class com.amazon.** { *; }
