@@ -215,7 +215,7 @@ FlyMobInterstitial mFlyMobInterstitial;
 ```
 2.In your Activity’s onCreate() method, instantiate the FlyMobInterstitial using the context and the zoneId (use onCreateView for fragment):
 ```java
-mFlyMobInterstitial = new FlyMobInterstitial(this, YOUR_ZONE_ID/*605778 for example*/);
+mFlyMobInterstitial = new FlyMobInterstitial(this, YOUR_ZONE_ID/*934102 for example*/);
 ```
 3.Add listener to your FlyMobInterstitial (you can add more than one listener if it is necessary):
 ```java
