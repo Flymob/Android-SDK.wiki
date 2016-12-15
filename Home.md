@@ -264,7 +264,7 @@ public class InterstitialActivity extends AppCompatActivity {
     View mButtonLoad;
     View mButtonShow;
     FlyMobInterstitial mFlyMobInterstitial;
-    private static final int ZONE_ID = 605778;
+    private static final int ZONE_ID = 934102;
  
     @Override
     protected void onCreate(Bundle savedInstanceState) {
