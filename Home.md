@@ -374,7 +374,7 @@ FlyMobNativeAd mFlyMobNativeAd;
 2.Instantiate the FlyMobNativeAd using the context and the zoneId:
 ```java
 //Some Ad networks need Activity's context, so pass here Activity's context, if it is possible!
-mFlyMobNativeAd = new FlyMobNativeAd(this, YOUR_ZONE_ID/*613296*/); 
+mFlyMobNativeAd = new FlyMobNativeAd(this, YOUR_ZONE_ID/*934105*/); 
 ```
 3.Add listener to your FlyMobNativeAd (you can add more than one listener if it is necessary):
 ```java
