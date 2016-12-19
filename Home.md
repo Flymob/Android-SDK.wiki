@@ -96,6 +96,21 @@ If you use proguard, add this to your proguard file:
 # Google Play Services library 9.0.0 only
 -dontwarn android.security.NetworkSecurityPolicy
 -keep public @com.google.android.gms.common.util.DynamiteApi class * { *; }
+
+# support-v4
+-keep class android.support.v4.app.Fragment { *; }
+-keep class android.support.v4.app.FragmentActivity { *; }
+-keep class android.support.v4.app.FragmentManager { *; }
+-keep class android.support.v4.app.FragmentTransaction { *; }
+-keep class android.support.v4.content.LocalBroadcastManager { *; }
+-keep class android.support.v4.util.LruCache { *; }
+-keep class android.support.v4.view.PagerAdapter { *; }
+-keep class android.support.v4.view.ViewPager { *; }
+-keep class android.support.v4.content.ContextCompat { *; }
+
+# support-v7-recyclerview
+-keep class android.support.v7.widget.RecyclerView { *; }
+-keep class android.support.v7.widget.LinearLayoutManager { *; }
 ```
 
 Integration
