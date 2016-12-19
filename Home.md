@@ -111,7 +111,7 @@ compile 'com.flymob:FlyMobSdk:1.8.7'
 compile 'com.google.android.gms:play-services-ads:8.4.0'
 
 //for facebook
-compile 'com.android.support:appcompat-v7:25.0.0'
+compile 'com.android.support:appcompat-v7:25.0.1'
 ```
 
 2.Facebook SDK is already added.
