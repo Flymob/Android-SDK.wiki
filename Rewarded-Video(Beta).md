@@ -6,6 +6,9 @@ compile 'com.flymob:FlyMobSdk:1.8.8'
 //the Android Advertising ID instead of the device ID, as required by Google.
 compile 'com.google.android.gms:play-services-ads:8.4.0'
 
+//for facebook
+compile 'com.android.support:appcompat-v7:25.0.1'
+
 //Amazon
 compile 'com.amazon.android:mobile-ads:5.+'
 ```
