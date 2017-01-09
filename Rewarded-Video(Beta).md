@@ -1,13 +1,13 @@
 1.Add lines below to your dependencies:
 ```xml
-compile 'com.flymob:FlyMobSdk:1.9.0'
+compile 'com.flymob:FlyMobSdk:1.9.2'
 //Admob
 //You should compile your app against the Google Play Services Library in order to use
 //the Android Advertising ID instead of the device ID, as required by Google.
 compile 'com.google.android.gms:play-services-ads:8.4.0'
 
 //for facebook
-compile 'com.android.support:appcompat-v7:25.0.1'
+compile 'com.android.support:appcompat-v7:25.1.0'
 
 //Amazon
 compile 'com.amazon.android:mobile-ads:5.+'
