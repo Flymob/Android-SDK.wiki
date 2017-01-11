@@ -12,7 +12,7 @@ compile 'com.android.support:appcompat-v7:25.1.0'
 
 That's all you need.
 
-**Note:** FlyMob Sdk includes classes of: Facebook, AppLovin, Chartboost, InMobi, Avocarot, Adcolony, Vungle, UnityAds. So remove any dependences on these ad networks, if you have them in your project to avoid conflicts.
+**Note:** FlyMob Sdk includes classes of: Facebook, AppLovin, Adcolony, Vungle, UnityAds. So remove any dependences on these ad networks, if you have them in your project to avoid conflicts.
 
 Rewarded video
 =====
