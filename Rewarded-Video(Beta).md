@@ -8,9 +8,6 @@ compile 'com.google.android.gms:play-services-ads:8.4.0'
 
 //for facebook
 compile 'com.android.support:appcompat-v7:25.1.0'
-
-//Amazon
-compile 'com.amazon.android:mobile-ads:5.+'
 ```
 
 That's all you need.
