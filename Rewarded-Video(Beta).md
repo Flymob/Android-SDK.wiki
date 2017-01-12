@@ -16,10 +16,10 @@ That's all you need.
 
 Rewarded video
 =====
-1.The FlyMob SDK provides a custom class, FlyMobRewardedVideo, that handles fetching and displaying rewarded videos.
+1.The FlyMob SDK provides a custom class, **FlyMobRewardedVideo**, that handles fetching and displaying rewarded videos.
 To ensure a **smooth** experience, you **should pre-fetch** the content as soon **as your Activity is created**, then display it if the fetch was successful.
 
-You should call FlyMobRewardedVideo.initialize to initialize rewarded video. Use the context and the zoneId.
+You should call **FlyMobRewardedVideo.initialize** to initialize rewarded video. Use the context and the zoneId.
 ```java
 FlyMobRewardedVideo.initialize(context, YOUR_ZONE_ID/*759265 for example*/);
 ```
