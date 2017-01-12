@@ -28,7 +28,7 @@ FlyMobRewardedVideo.initialize(context, YOUR_ZONE_ID/*759265 for example*/);
 FlyMobRewardedVideo.setListener(new IFlyMobRewardedVideoListener() {
             @Override
             public void loaded() {
-                //now you can show ads. Loaded can be called several times.
+                //now you can show ads. Event can be called several times.
             }
 
             @Override
