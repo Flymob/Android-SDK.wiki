@@ -41,7 +41,7 @@ If you use proguard, add this to your proguard file:
 -keep public class com.mopub.**
 -keepclassmembers class com.mopub.** { public *; }
 -keep public class com.mopub.mobileads.* { public *; }
--dontwarn com.mopub.volley.toolbox.**
+-dontwarn com.mopub.**
 
 # Applovin
 -keep class com.applovin.** { *; }
