@@ -6,6 +6,7 @@
     * [Jar integration](https://github.com/Flymob/Android-SDK/wiki#jar-integration)
 * [Interstitial](https://github.com/Flymob/Android-SDK/wiki#interstitial)
     * [Mediation Adapters](https://github.com/Flymob/Android-SDK/wiki/Mediation-Adapters)
+* [RewardedVideo](https://github.com/Flymob/Android-SDK/wiki/Rewarded-Video)
 * [NativeAd](https://github.com/Flymob/Android-SDK/wiki#nativead)
 
 
